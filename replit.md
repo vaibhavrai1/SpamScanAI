@@ -4,6 +4,20 @@ This is a **Spam Email Classifier** application built with Streamlit that allows
 
 The primary purpose is to demonstrate and compare different classification algorithms (Naive Bayes, Logistic Regression, and SVM) for spam detection, with built-in visualizations for performance analysis.
 
+## Recent Changes (November 10, 2025)
+
+**Added Advanced Features:**
+1. ✅ CSV upload functionality - Upload custom email datasets with automatic validation and model retraining
+2. ✅ Model comparison - Compare Naive Bayes, Logistic Regression, and Linear SVM side-by-side
+3. ✅ Feature importance visualization - See which words are most indicative of spam vs ham
+4. ✅ ROC curve analysis - Visual comparison of all models with AUC scores
+5. ✅ Model export - Download trained models with vectorizers for use in other applications
+6. ✅ Enhanced UI - 7 tabs organizing all features: Dataset & Training, Test Classifier, Model Comparison, ROC Curves, Feature Importance, Export Model, Learn More
+
+**Security Improvements:**
+- Removed unsafe model import functionality to prevent pickle deserialization vulnerabilities
+- Export-only workflow for model persistence
+
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
